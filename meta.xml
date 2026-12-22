@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+	<name>Wii clicker</name>
+	<version>1.0.0</version>
+	<release_date>20261221000000</release_date>
+	<coder>SimonYT</coder>
+	<short_description>A clicker for the Wii </short_description>
+	<long_description>A to click , B for cpc upgrade and 1 for rebirth . This is my first game so please don't say it is bad 
+</long_description>
+</app>
